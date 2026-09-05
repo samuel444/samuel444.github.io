@@ -19,9 +19,10 @@ Then open `http://localhost:4173/`. Opening files directly is not recommended be
 - `projects/equity-selector/index.html` — equity research case study
 - `assets/css/` — shared design system and case-study layouts
 - `assets/images/social-card.png` — Open Graph and X/Twitter preview
+- `assets/reports/equity-selector-project-report.pdf` — final Equity Selector methodology report
 - `404.html`, `robots.txt`, `sitemap.xml` — web platform and discovery files
 
-Project facts and source links should be checked against the latest README in each folder of [Progressive-Projects](https://github.com/samuel444/Progressive-Projects/tree/main/Projects) before substantive copy changes. Decorative charts are deliberately labelled illustrative and must never be presented as empirical project results.
+Project facts and source links should be checked against the latest README in each folder of [Progressive-Projects](https://github.com/samuel444/Progressive-Projects/tree/main/Projects) before substantive copy changes. Replace the locally hosted report whenever a new final version is published.
 
 ## Updating content and visuals
 
