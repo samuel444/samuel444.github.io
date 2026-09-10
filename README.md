@@ -1,6 +1,6 @@
 # Samuel Whitby — Quantitative Finance Portfolio
 
-A static, accessible portfolio for [samuel444.github.io](https://samuel444.github.io/), presenting two quantitative-finance projects as concise case studies.
+A static, accessible portfolio for [samuel444.github.io](https://samuel444.github.io/), presenting three quantitative-finance projects as concise case studies.
 
 ## Local preview
 
@@ -16,10 +16,12 @@ Then open `http://localhost:4173/`. Opening files directly is not recommended be
 
 - `index.html` — homepage, featured projects, principles and about content
 - `projects/options-risk-engine/index.html` — derivatives pricing and risk case study
-- `projects/equity-selector/index.html` — equity research case study
+- `projects/equity-model-research/index.html` — predictive equity-model research case study
+- `projects/horizon-score-strategy/index.html` — systematic equity-strategy case study
 - `assets/css/` — shared design system and case-study layouts
 - `assets/images/social-card.png` — Open Graph and X/Twitter preview
-- `assets/reports/equity-selector-project-report.pdf` — final Equity Selector methodology report
+- `assets/reports/equity-model-research-project-report.pdf` — Equity Model Research report
+- `assets/reports/horizon-score-strategy-project-report.pdf` — Horizon Score Strategy report
 - `404.html`, `robots.txt`, `sitemap.xml` — web platform and discovery files
 
 Project facts and source links should be checked against the latest README in each folder of [Progressive-Projects](https://github.com/samuel444/Progressive-Projects/tree/main/Projects) before substantive copy changes. Replace the locally hosted report whenever a new final version is published.
@@ -35,7 +37,7 @@ Edit the relevant HTML file directly. Shared colour, spacing and typography rule
 3. Open **Settings → Pages** in GitHub.
 4. Under **Build and deployment**, select **Deploy from a branch**.
 5. Select **main** and **/(root)**, then save.
-6. When deployment completes, check the homepage, both project routes, `/404.html`, `/robots.txt` and `/sitemap.xml` over HTTPS.
+6. When deployment completes, check the homepage, all three project routes, `/404.html`, `/robots.txt` and `/sitemap.xml` over HTTPS.
 
 ## Pre-deployment checklist
 
